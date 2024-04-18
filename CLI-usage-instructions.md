@@ -69,7 +69,7 @@ config|cfg [options]    define a default config for the server
 Options: 
 --dhost <dhost>    define default server host
 --dport <dport>    define default server port
---jwtkey <jwtkey>  define jwk key for signing login tokens
+--jwtkey <jwtkey>  define jwt key for signing login tokens
 --dbname <dbname>  define name for signed up users database 
 -h, --help         display help for command
  
