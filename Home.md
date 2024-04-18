@@ -13,4 +13,4 @@ This will enable users to use server feature or to configure it.
 ## See the usage instructions here
 
 * [CLI usage](https://github.com/stbestichhh/lcs-cloud-storage-server/wiki/CLI-usage-instructions)
-* [API usage]()
+* [API usage](https://github.com/stbestichhh/lcs-cloud-storage-server/wiki/API-usage-instructions)
