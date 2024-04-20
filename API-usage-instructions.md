@@ -1,3 +1,1 @@
-# API Documentation
-
-Documentation can be found [here](https://apidog.com/apidoc/project-500233).
+ApiDog documentation can be found [here](https://apidog.com/apidoc/project-500233).
