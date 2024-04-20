@@ -12,3 +12,4 @@ This will enable users to use server feature or to configure it.
 
 * [CLI usage](https://github.com/stbestichhh/lcs-cloud-storage-server/wiki/CLI-usage-instructions)
 * [API usage](https://github.com/stbestichhh/lcs-cloud-storage-server/wiki/API-usage-instructions)
+* [Explanation of .env](https://github.com/stbestichhh/lcs-cloud-storage-server/wiki/Explanation-for-.env
