@@ -56,7 +56,6 @@ Login to user account.
 ```json
 {
     "message": "Successfully signed in."
-    “authentication_token”: “…”
 }
 ```
 
