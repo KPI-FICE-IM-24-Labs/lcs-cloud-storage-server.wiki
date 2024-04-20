@@ -1,5 +1,3 @@
-## About
-
 LCS - is a local cloud storage server. 
 The Local Cloud Storage Server project aims to develop a robust and secure local cloud storage solution. 
 This system will provide users with the ability to store, retrieve, and manage their data locally while enjoying the benefits of cloud storage such as scalability, accessibility, and reliability. 
