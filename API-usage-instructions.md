@@ -230,7 +230,7 @@ Bearer <auth token>
 #### Url example
 
 ```
-http://localhost:3000/storage/rmrf/dir1/file.txt
+http://localhost:3000/storage/rm/dir1/file.txt
 ```
 
 ### Response
