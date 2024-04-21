@@ -18,39 +18,7 @@ $ yarn install
 $ npm i -g lcs-cloud-storage
 ```
 
-## 2. Deployment
-
-#### Start the server to production
-
-* From cli
-
-See [usage instructions](#how-to-use) to find out how to use cli
-
-```shell
-$ lcs [options] server|run [options]
-```
-
-* With installing dependencies
-
-```shell
-$ yarn build
-$ yarn start:prod
-```
-
-* Without installing dependencies
-
-```shell
-$ docker build -t lcs-cloud-storage:0.0.1 .
-$ docker run -p <port>:9110 lcs-cloud-storage:0.0.1
-```
-
-#### Start server locally
-
-```shell
-$ yarn start:dev
-```
-
-## 3. How to use
+## 2. How to use
 
 Usage: `lcs [options] [command]`
 
