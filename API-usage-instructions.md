@@ -296,3 +296,9 @@ Bearer <auth token>
 ```
 http://localhost:3000/storage/download/file.txt
 ```
+
+### Possible exceptions
+
+```
+403 | No such file 'Target path does not exists'
+```
