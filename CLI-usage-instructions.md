@@ -78,4 +78,10 @@ Options:
 -p, --port <port>    tell server which port to use
 -h, --host <host>    tell server which host to use
 --help               display help for command
+
+prune [options]    clear server data and delete it
+Options:
+-c, --config    clear server config
+-s, --storage   clear server storage
+-a, --all       clear all server data
 ```
