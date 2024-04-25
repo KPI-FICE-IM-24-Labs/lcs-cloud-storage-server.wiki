@@ -162,14 +162,6 @@ http://localhost:3000/storage/md/dir1/newdir
 }
 ```
 
-### Response
-
-```json
-{
-    "directory": "/Users/user/.lcs/storage/<user_dir_id>/dir1/newdir/dir3"
-}
-```
-
 ### Possible exceptions
 
 ```
@@ -239,13 +231,6 @@ http://localhost:3000/storage/mv/dir1
 ```
 
 ### Response
-
-```json
-{
-    "oldDirpath": "/Users/user/.lcs/storage/<user_dir_id>/dir1",
-    "newDirpath": "/Users/user/.lcs/storage/<user_dir_id>/new/dir/path/dir2"
-}
-```
 
 ### Possible exceptions
 
