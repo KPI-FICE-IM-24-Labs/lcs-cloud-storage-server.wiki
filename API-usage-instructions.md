@@ -70,6 +70,39 @@ Login to user account.
 
 ## Filesystem
 
+### `GET /storage/cat/*`
+
+Shows files content
+
+### Authentication
+
+```
+Bearer <auth token>
+```
+
+### Request
+
+#### Url example
+
+```
+http://localhost:3000/storage/cat/file.txt
+```
+
+### Response
+
+```json
+{
+    "content": "string"
+}
+```
+
+### Possible exceptions
+
+```
+403 | Path does not exists 'If specified path not exists'
+```
+
+
 ### `GET /storage/ls/*`
 
 Lists directory content on the specified path
@@ -141,6 +174,44 @@ http://localhost:3000/storage/md/dir1/newdir
 
 ```
 403 | No name provided 'If 'dirname' in request body is missing'
+```
+
+### `POST /storage/touch/*`
+
+Creates file in the specified path. If path not exists, will create throw error.
+
+### Authentication
+
+```
+Bearer <auth token>
+```
+
+### Request
+
+#### Url example
+
+```
+http://localhost:3000/storage/touch/file.txt
+```
+
+```json
+{
+    "content": string
+}
+```
+
+### Response
+
+```json
+{
+    "message": "File created"
+}
+```
+
+### Possible exceptions
+
+```
+403 | No such file or directory 'path does not exists'
 ```
 
 ### `PUT /storage/mv/*`
